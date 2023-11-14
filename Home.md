@@ -1,0 +1,1 @@
+This wiki is a supplement to the [docs wiki](https://github.com/linux-on-ibm-z/docs/wiki) that is maintained by the AI on IBM Z and LinuxONE community. It is a collection of documents and tutorials to help you get open-source software up and running on Linux on Z. 
